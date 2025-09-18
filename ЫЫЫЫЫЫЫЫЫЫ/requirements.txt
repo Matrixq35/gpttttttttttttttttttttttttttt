@@ -1,0 +1,8 @@
+aiogram==3.2.0
+SQLAlchemy==2.0.23
+asyncpg==0.29.0
+httpx==0.24.1
+pydantic==2.6.1
+pydantic-settings==2.0.3
+python-dotenv==1.0.0
+twocaptcha-python==0.0.1
